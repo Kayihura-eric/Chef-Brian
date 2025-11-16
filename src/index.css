@@ -1,0 +1,81 @@
+*{
+  box-sizing: border-box;
+  margin: 0;
+}
+body{
+  font-family: inter, sans-serif;
+  color: black;
+  background-color: rgb(245, 241, 236);
+}
+header{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  background-color: white;
+  height: 80px;
+  box-shadow: 0 0 2px 3px rgba(0,0,0, 0.2);
+}
+header > h1{
+  font-family: inter, sans-serif;
+  font-weight: 500;
+  opacity: .7;
+}
+main{
+  margin: 2em;
+}
+.add-ingredient-form{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+}
+.ingredient{
+  flex-grow: 1;
+  min-width: 150px;
+  max-width: 400px;
+  padding: 9px 13px ;
+  border: 1px solid rgba(0,0,0, 0.2);
+  border-radius: 6px;
+  height: 40px;
+}
+.add-ingredient-btn{
+   padding: 9px 13px;
+   height: 40px;
+   border: 1px solid rgba(0,0,0, 0.2);
+   border-radius: 6px;
+   font-size: 15px;
+}
+.add-ingredient-btn::before{
+  content: "+";
+  margin-right: 5px;
+  font-size: 15px;
+  font-weight: bolder;
+}
+.ingredient-title{
+  font-size: 1.5rem;
+  margin-top: 25px;
+}
+.ingredient-ul{
+  margin: 20px 0;
+}
+.ingredient-section{
+  display: flex;
+  justify-content: space-between;
+  padding: 1.5em;
+  background-color: rgb(250, 228, 231);
+  border-radius: 10px;
+}
+.recipe-title{
+  padding-bottom: 5px;
+}
+.recipe-btn{
+  background-color: rgb(207, 42, 42);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  width: 100px;
+}
+
+
